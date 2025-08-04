@@ -11,7 +11,13 @@ Making use of links, images, handling text, headlines, paragraphs, lists, and na
 
 #### Desktop
 
-![](./images/)
+#### Home
+
+![](./images/screenshot-home-page.png)
+
+#### Recipes pages
+
+![](./images/screenshot-recipe-page.png)
 
 ### Links
 
