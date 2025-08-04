@@ -4,6 +4,9 @@ This is a solution to the [PROJECT: Recipes ](https://www.theodinproject.com/les
 
 ## Description
 
+A website for showcasing recipes, using the basic knowles from HTML.
+Making use of links, images, handling text, headlines, paragraphs, lists, and navigation concepts.
+
 ### Screenshot
 
 #### Desktop
@@ -13,7 +16,7 @@ This is a solution to the [PROJECT: Recipes ](https://www.theodinproject.com/les
 ### Links
 
 - Solution URL: (https://github.com/AlexanderC04/odin-recipes)
-<!-- - Live Site URL: (https://alexanderc04.github.io/) -->
+- Live Site URL: (https://alexanderc04.github.io/odin-recipes)
 
 ## Author
 
