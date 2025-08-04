@@ -11,7 +11,7 @@ Making use of links, images, handling text, headlines, paragraphs, lists, and na
 
 #### Desktop
 
-![](/images/)
+![](./images/)
 
 ### Links
 
