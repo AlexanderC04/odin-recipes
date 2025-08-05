@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: beige;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  color: rgb(24, 101, 150);
+  margin: 10px 0;
+}
+
+a {
+  margin: 20px 0;
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: rgb(24, 101, 150);
+}
+
+a:hover {
+  color: rgb(7, 55, 85);
+}
+
+img {
+  width: 550px;
+  height: auto;
+}
+ul > img {
+  width: 450px;
+  height: auto;
+}
